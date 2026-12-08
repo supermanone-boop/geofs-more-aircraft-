@@ -1,0 +1,3402 @@
+[
+  {
+    "index": 0,
+    "name": "GEAR_Center",
+    "durationSeconds": 10.0,
+    "channels": 34,
+    "targetNodes": [
+      {
+        "index": 26,
+        "name": "CenterLeg_Aux2"
+      },
+      {
+        "index": 21,
+        "name": "CenterLeg_Aux1"
+      },
+      {
+        "index": 31,
+        "name": "CenterLeg_Aux3.1"
+      },
+      {
+        "index": 1,
+        "name": "CenterUpLeg"
+      },
+      {
+        "index": 16,
+        "name": "CenterLeg_Aux3.2"
+      },
+      {
+        "index": 10,
+        "name": "CenterLeg_Aux4.1"
+      },
+      {
+        "index": 3,
+        "name": "CenterBaseWheel"
+      },
+      {
+        "index": 7,
+        "name": "CenterLeg_Aux4.2"
+      },
+      {
+        "index": 22,
+        "name": "CenterLeg_Aux1.3"
+      },
+      {
+        "index": 166,
+        "name": "CenterLeg_Aux1.1"
+      },
+      {
+        "index": 167,
+        "name": "CenterLeg_Aux1.2"
+      },
+      {
+        "index": 27,
+        "name": "CenterLeg_Aux2.3"
+      },
+      {
+        "index": 170,
+        "name": "CenterLeg_Aux2.1"
+      },
+      {
+        "index": 171,
+        "name": "CenterLeg_Aux2.2"
+      }
+    ],
+    "paths": [
+      "rotation",
+      "scale",
+      "translation"
+    ]
+  },
+  {
+    "index": 1,
+    "name": "GEAR_Left",
+    "durationSeconds": 10.0,
+    "channels": 31,
+    "targetNodes": [
+      {
+        "index": 116,
+        "name": "LeftUpLeg"
+      },
+      {
+        "index": 117,
+        "name": "LeftLeg"
+      },
+      {
+        "index": 121,
+        "name": "LeftLeg_Aux1.2"
+      },
+      {
+        "index": 124,
+        "name": "LeftLeg_Aux1.1"
+      },
+      {
+        "index": 126,
+        "name": "LeftLeg_Aux2.1"
+      },
+      {
+        "index": 128,
+        "name": "LeftLeg_Aux3.1"
+      },
+      {
+        "index": 133,
+        "name": "LeftUpLeg_Aux1"
+      },
+      {
+        "index": 134,
+        "name": "LeftLeg_Aux3.2"
+      },
+      {
+        "index": 131,
+        "name": "LeftLeg_Aux2.2"
+      },
+      {
+        "index": 138,
+        "name": "LeftUpLeg_Aux3.1"
+      },
+      {
+        "index": 139,
+        "name": "LeftUpLeg_Aux3.2"
+      },
+      {
+        "index": 187,
+        "name": "LeftUpLeg_Aux2"
+      },
+      {
+        "index": 188,
+        "name": "LeftUpLeg_Aux3.3"
+      }
+    ],
+    "paths": [
+      "rotation",
+      "scale",
+      "translation"
+    ]
+  },
+  {
+    "index": 2,
+    "name": "GEAR_Right",
+    "durationSeconds": 10.0,
+    "channels": 31,
+    "targetNodes": [
+      {
+        "index": 182,
+        "name": "RightUpLeg_Aux2"
+      },
+      {
+        "index": 183,
+        "name": "RightUpLeg_Aux3.3"
+      },
+      {
+        "index": 163,
+        "name": "RightUpLeg_Aux3.1"
+      },
+      {
+        "index": 164,
+        "name": "RightUpLeg_Aux3.2"
+      },
+      {
+        "index": 161,
+        "name": "RightLeg_Aux2.2"
+      },
+      {
+        "index": 141,
+        "name": "RightUpLeg"
+      },
+      {
+        "index": 142,
+        "name": "RightLeg"
+      },
+      {
+        "index": 146,
+        "name": "RightLeg_Aux1.2"
+      },
+      {
+        "index": 149,
+        "name": "RightLeg_Aux1.1"
+      },
+      {
+        "index": 151,
+        "name": "RightLeg_Aux3.1"
+      },
+      {
+        "index": 153,
+        "name": "RightLeg_Aux2.1"
+      },
+      {
+        "index": 156,
+        "name": "RightUpLeg_Aux1"
+      },
+      {
+        "index": 157,
+        "name": "RightLeg_Aux3.2"
+      }
+    ],
+    "paths": [
+      "rotation",
+      "scale",
+      "translation"
+    ]
+  },
+  {
+    "index": 3,
+    "name": "HANDLING_Elevator",
+    "durationSeconds": 0.066667,
+    "channels": 2,
+    "targetNodes": [
+      {
+        "index": 38,
+        "name": "LeftElevator"
+      },
+      {
+        "index": 43,
+        "name": "RightElevator"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 4,
+    "name": "HANDLING_Aileron_L",
+    "durationSeconds": 0.066667,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 192,
+        "name": "LeftAileron"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 5,
+    "name": "HANDLING_Aileron_R",
+    "durationSeconds": 0.066667,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 194,
+        "name": "RightAileron"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 6,
+    "name": "HANDLING_Flaps_R",
+    "durationSeconds": 0.033333,
+    "channels": 14,
+    "targetNodes": [
+      {
+        "index": 98,
+        "name": "RightFlaps1"
+      },
+      {
+        "index": 102,
+        "name": "RightFlaps_Aux1"
+      },
+      {
+        "index": 99,
+        "name": "RightFlaps_Aux2"
+      },
+      {
+        "index": 109,
+        "name": "RightFlaps2"
+      },
+      {
+        "index": 113,
+        "name": "RighFlaps2_Aux2"
+      },
+      {
+        "index": 110,
+        "name": "RightFlaps2_Aux1"
+      }
+    ],
+    "paths": [
+      "rotation",
+      "scale",
+      "translation"
+    ]
+  },
+  {
+    "index": 7,
+    "name": "HANDLING_Spoiler_L3",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 80,
+        "name": "LeftSpoiler3"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 8,
+    "name": "HANDLING_Spoiler_R1",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 107,
+        "name": "RightSpoiler1"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 9,
+    "name": "GEAR_Steering",
+    "durationSeconds": 0.133333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 2,
+        "name": "CenterLeg"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 10,
+    "name": "HANDLING_Rudder",
+    "durationSeconds": 0.066667,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 35,
+        "name": "Rudder"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 11,
+    "name": "HANDLING_ElevatorTrim",
+    "durationSeconds": 0.066667,
+    "channels": 2,
+    "targetNodes": [
+      {
+        "index": 39,
+        "name": "LeftTrimElevator"
+      },
+      {
+        "index": 44,
+        "name": "RightTrimElevator"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 12,
+    "name": "ENGINE_Turbine_1",
+    "durationSeconds": 0.133333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 52,
+        "name": "Prop1"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 13,
+    "name": "ENGINE_Turbine_2",
+    "durationSeconds": 0.133333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 48,
+        "name": "Prop2"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 14,
+    "name": "GEAR_Center_Tire",
+    "durationSeconds": 0.133333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 4,
+        "name": "CenterWheel"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 15,
+    "name": "GEAR_Left_Tire",
+    "durationSeconds": 0.133333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 118,
+        "name": "LeftWheel"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 16,
+    "name": "GEAR_Right_Tire",
+    "durationSeconds": 0.133333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 143,
+        "name": "RightWheel"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 17,
+    "name": "l_reverse_key",
+    "durationSeconds": 0.033333,
+    "channels": 14,
+    "targetNodes": [
+      {
+        "index": 58,
+        "name": "Prop1_Aux1"
+      },
+      {
+        "index": 59,
+        "name": "Prop1_Aux1.1"
+      },
+      {
+        "index": 56,
+        "name": "Prop1_Aux1.2"
+      },
+      {
+        "index": 62,
+        "name": "Prop1_Aux2"
+      },
+      {
+        "index": 64,
+        "name": "Prop1_Aux2.1"
+      },
+      {
+        "index": 66,
+        "name": "Prop1_Aux2.2"
+      }
+    ],
+    "paths": [
+      "rotation",
+      "scale",
+      "translation"
+    ]
+  },
+  {
+    "index": 18,
+    "name": "r_reverse_key",
+    "durationSeconds": 0.033333,
+    "channels": 14,
+    "targetNodes": [
+      {
+        "index": 68,
+        "name": "Prop2_Aux1"
+      },
+      {
+        "index": 69,
+        "name": "Prop2_Aux1.1"
+      },
+      {
+        "index": 72,
+        "name": "Prop2_Aux1.2"
+      },
+      {
+        "index": 74,
+        "name": "Prop2_Aux2"
+      },
+      {
+        "index": 75,
+        "name": "Prop2_Aux2.1"
+      },
+      {
+        "index": 78,
+        "name": "Prop2_Aux2.2"
+      }
+    ],
+    "paths": [
+      "rotation",
+      "scale",
+      "translation"
+    ]
+  },
+  {
+    "index": 19,
+    "name": "HANDLING_Flaps_L",
+    "durationSeconds": 0.033333,
+    "channels": 14,
+    "targetNodes": [
+      {
+        "index": 82,
+        "name": "LeftFlaps1"
+      },
+      {
+        "index": 86,
+        "name": "LeftFlaps_Aux1"
+      },
+      {
+        "index": 83,
+        "name": "LeftFlaps_Aux2"
+      },
+      {
+        "index": 91,
+        "name": "LeftFlaps2"
+      },
+      {
+        "index": 92,
+        "name": "LeftFlaps2_Aux1"
+      },
+      {
+        "index": 95,
+        "name": "LeftFlaps2_Aux2"
+      }
+    ],
+    "paths": [
+      "rotation",
+      "scale",
+      "translation"
+    ]
+  },
+  {
+    "index": 20,
+    "name": "HANDLING_Spoiler_L1",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 89,
+        "name": "LeftSpoiler1"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 21,
+    "name": "HANDLING_Spoiler_R2",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 174,
+        "name": "RightSpoiler2"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 22,
+    "name": "HANDLING_Spoiler_L2",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 176,
+        "name": "LeftSpoiler2"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 23,
+    "name": "HANDLING_Spoiler_R3",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 105,
+        "name": "RightSpoiler3"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 24,
+    "name": "TRANSPONDER_Push_Ident_2",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 664,
+        "name": "TRANSPONDER_Push_Ident_2"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 25,
+    "name": "TRANSPONDER_Push_Ident_1",
+    "durationSeconds": 0.033333,
+    "channels": 3,
+    "targetNodes": [
+      {
+        "index": 652,
+        "name": "TRANSPONDER_Push_Ident_1"
+      }
+    ],
+    "paths": [
+      "rotation",
+      "scale",
+      "translation"
+    ]
+  },
+  {
+    "index": 26,
+    "name": "SAFETY_Switch_ELT",
+    "durationSeconds": 0.066667,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 274,
+        "name": "SAFETY_Switch_ELT"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 27,
+    "name": "SAFETY_Push_Extinguisher_APU_Cover",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 369,
+        "name": "SAFETY_Push_Extinguisher_APU_Cover"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 28,
+    "name": "SAFETY_Push_Extinguisher_2_Cover",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 368,
+        "name": "SAFETY_Push_Extinguisher_2_Cover"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 29,
+    "name": "SAFETY_Push_Extinguisher_1_Cover",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 367,
+        "name": "SAFETY_Push_Extinguisher_1_Cover"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 30,
+    "name": "PRESSURIZATION_Push_Flow",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 494,
+        "name": "PRESSURIZATION_Push_Flow"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 31,
+    "name": "PRESSURIZATION_Push_Dump_Cover",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 538,
+        "name": "PRESSURIZATION_Push_Dump_Cover"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 32,
+    "name": "PRESSURIZATION_Push_Bleed_Mode_2",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 482,
+        "name": "PRESSURIZATION_Push_Bleed_Mode_2"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 33,
+    "name": "PRESSURIZATION_Push_Bleed_Mode_1",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 500,
+        "name": "PRESSURIZATION_Push_Bleed_Mode_1"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 34,
+    "name": "PRESSURIZATION_Push_Bleed_Isolate",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 488,
+        "name": "PRESSURIZATION_Push_Bleed_Isolate"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 35,
+    "name": "PRESSURIZATION_Push_Bleed_APU",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 491,
+        "name": "PRESSURIZATION_Push_Bleed_APU"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 36,
+    "name": "PRESSURIZATION_Push_Bleed_1",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 497,
+        "name": "PRESSURIZATION_Push_Bleed_1"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 37,
+    "name": "PRESSURIZATION_Push_Bleed_2",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 479,
+        "name": "PRESSURIZATION_Push_Bleed_2"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 38,
+    "name": "PRESSURIZATION_Knob_Mode",
+    "durationSeconds": 0.066667,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 468,
+        "name": "PRESSURIZATION_Knob_Mode"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 39,
+    "name": "LIGHTING_Switch_Wing",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 397,
+        "name": "LIGHTING_Switch_Wing"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 40,
+    "name": "LIGHTING_Switch_Taxi",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 403,
+        "name": "LIGHTING_Switch_Taxi"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 41,
+    "name": "LIGHTING_Switch_Seatbelt",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 389,
+        "name": "LIGHTING_Switch_Seatbelt"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 42,
+    "name": "LIGHTING_Switch_Recognition",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 401,
+        "name": "LIGHTING_Switch_Recognition"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 43,
+    "name": "LIGHTING_Switch_Pulse",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 399,
+        "name": "LIGHTING_Switch_Pulse"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 44,
+    "name": "LIGHTING_Switch_Logo",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 393,
+        "name": "LIGHTING_Switch_Logo"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 45,
+    "name": "LIGHTING_Switch_Landing_2",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 405,
+        "name": "LIGHTING_Switch_Landing_2"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 46,
+    "name": "LIGHTING_Switch_Landing_1",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 407,
+        "name": "LIGHTING_Switch_Landing_1"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 47,
+    "name": "LIGHTING_Switch_Emergency",
+    "durationSeconds": 0.066667,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 353,
+        "name": "LIGHTING_Switch_Emergency"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 48,
+    "name": "LIGHTING_Switch_Doors",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 391,
+        "name": "LIGHTING_Switch_Doors"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 49,
+    "name": "LIGHTING_Switch_Beacon",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 395,
+        "name": "LIGHTING_Switch_Beacon"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 50,
+    "name": "LIGHTING_Knob_PFD_2",
+    "durationSeconds": 0.8,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 451,
+        "name": "LIGHTING_Knob_PFD_2"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 51,
+    "name": "LIGHTING_Knob_PFD_1",
+    "durationSeconds": 0.8,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 449,
+        "name": "LIGHTING_Knob_PFD_1"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 52,
+    "name": "LIGHTING_Knob_Panel",
+    "durationSeconds": 0.8,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 546,
+        "name": "LIGHTING_Knob_Panel"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 53,
+    "name": "LIGHTING_Knob_Map_2",
+    "durationSeconds": 0.8,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 377,
+        "name": "LIGHTING_Knob_Map_2"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 54,
+    "name": "LIGHTING_Knob_Map_1",
+    "durationSeconds": 0.8,
+    "channels": 3,
+    "targetNodes": [
+      {
+        "index": 460,
+        "name": "LIGHTING_Knob_Map_1"
+      }
+    ],
+    "paths": [
+      "rotation",
+      "scale",
+      "translation"
+    ]
+  },
+  {
+    "index": 55,
+    "name": "LIGHTING_Knob_Flood",
+    "durationSeconds": 0.8,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 548,
+        "name": "LIGHTING_Knob_Flood"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 56,
+    "name": "LIGHTING_Knob_Aux",
+    "durationSeconds": 0.8,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 550,
+        "name": "LIGHTING_Knob_Aux"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 57,
+    "name": "LANDING_GEAR_Switch_ParkingBrake",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 387,
+        "name": "LANDING_GEAR_Switch_ParkingBrake"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 58,
+    "name": "LANDING_GEAR_Lever_Gear",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 265,
+        "name": "LANDING_GEAR_Lever_Gear"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 59,
+    "name": "HYDRAULICS_Switch_2",
+    "durationSeconds": 0.066667,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 270,
+        "name": "HYDRAULICS_Switch_2"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 60,
+    "name": "HYDRAULICS_Switch_1",
+    "durationSeconds": 0.066667,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 271,
+        "name": "HYDRAULICS_Switch_1"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 61,
+    "name": "HYDRAULICS_Knob_Mode",
+    "durationSeconds": 0.066667,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 464,
+        "name": "HYDRAULICS_Knob_Mode"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 62,
+    "name": "HANDLING_YOKE_Switch_ElevatorTrim_2",
+    "durationSeconds": 0.066667,
+    "channels": 3,
+    "targetNodes": [
+      {
+        "index": 667,
+        "name": "HANDLING_YOKE_Switch_ElevatorTrim_2"
+      }
+    ],
+    "paths": [
+      "rotation",
+      "scale",
+      "translation"
+    ]
+  },
+  {
+    "index": 63,
+    "name": "HANDLING_YOKE_Switch_ElevatorTrim_1",
+    "durationSeconds": 0.066667,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 655,
+        "name": "HANDLING_YOKE_Switch_ElevatorTrim_1"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 64,
+    "name": "HANDLING_YOKE_Lever_StickForeAft",
+    "durationSeconds": 0.066667,
+    "channels": 2,
+    "targetNodes": [
+      {
+        "index": 648,
+        "name": "HANDLING_Yoke_1_Rod_helper"
+      },
+      {
+        "index": 659,
+        "name": "HANDLING_Yoke_2_Rod_helper"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 65,
+    "name": "HANDLING_Switch_Trim",
+    "durationSeconds": 0.066667,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 375,
+        "name": "HANDLING_Switch_Trim"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 66,
+    "name": "HANDLING_Switch_AileronTrim_LR",
+    "durationSeconds": 0.066667,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 463,
+        "name": "HANDLING_Switch_AileronTrim_LR"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 67,
+    "name": "HANDLING_RudderPedals_Brake_l",
+    "durationSeconds": 0.033333,
+    "channels": 2,
+    "targetNodes": [
+      {
+        "index": 586,
+        "name": "HANDLING_RudderPedals_1_2_Brake"
+      },
+      {
+        "index": 584,
+        "name": "HANDLING_RudderPedals_1_1_Brake"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 68,
+    "name": "HANDLING_RudderPedals",
+    "durationSeconds": 0.066667,
+    "channels": 2,
+    "targetNodes": [
+      {
+        "index": 583,
+        "name": "HANDLING_RudderPedals_1"
+      },
+      {
+        "index": 588,
+        "name": "HANDLING_RudderPedals_2"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 69,
+    "name": "HANDLING_Lever_Flaps",
+    "durationSeconds": 0.1,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 264,
+        "name": "HANDLING_Lever_Flaps"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 70,
+    "name": "HANDLING_Knob_RudderTrim",
+    "durationSeconds": 0.066667,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 541,
+        "name": "HANDLING_Knob_RudderTrim"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 71,
+    "name": "FUEL_Switch_Pump_2",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 509,
+        "name": "FUEL_Switch_Pump_2"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 72,
+    "name": "FUEL_Switch_Pump_1",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 512,
+        "name": "FUEL_Switch_Pump_1"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 73,
+    "name": "FUEL_Switch_OpenClosed",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 506,
+        "name": "FUEL_Switch_OpenClosed"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 74,
+    "name": "FUEL_Switch_NormOff",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 515,
+        "name": "FUEL_Switch_NormOff"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 75,
+    "name": "FUEL_Switch_Crossfeed",
+    "durationSeconds": 0.066667,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 370,
+        "name": "FUEL_Switch_Crossfeed"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 76,
+    "name": "FUEL_Push_RunStop_2",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 532,
+        "name": "FUEL_Push_RunStop_2"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 77,
+    "name": "FUEL_Push_RunStop_1",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 529,
+        "name": "FUEL_Push_RunStop_1"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 78,
+    "name": "ENGINE_Push_Starter_2",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 528,
+        "name": "ENGINE_Push_Starter_2"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 79,
+    "name": "ENGINE_Push_Starter_1",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 527,
+        "name": "ENGINE_Push_Starter_1"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 80,
+    "name": "ENGINE_Lever_Throttle_2",
+    "durationSeconds": 0.066667,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 568,
+        "name": "ENGINE_Lever_Throttle_2"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 81,
+    "name": "ENGINE_Lever_Throttle_1",
+    "durationSeconds": 0.066667,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 257,
+        "name": "ENGINE_Lever_Throttle_1"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 82,
+    "name": "ELECTRICAL_Switch_ExternalPower_1",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 442,
+        "name": "ELECTRICAL_Switch_ExternalPower_1"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 83,
+    "name": "ELECTRICAL_Switch_Battery_STBY_1",
+    "durationSeconds": 0.066667,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 352,
+        "name": "ELECTRICAL_Switch_Battery_STBY_1"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 84,
+    "name": "ELECTRICAL_Switch_Battery_Master_2",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 439,
+        "name": "ELECTRICAL_Switch_Battery_Master_2"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 85,
+    "name": "ELECTRICAL_Switch_Battery_Master_1",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 436,
+        "name": "ELECTRICAL_Switch_Battery_Master_1"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 86,
+    "name": "ELECTRICAL_Switch_APU_Starter",
+    "durationSeconds": 0.066667,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 472,
+        "name": "ELECTRICAL_Switch_APU_Starter"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 87,
+    "name": "ELECTRICAL_Switch_APU_Generator",
+    "durationSeconds": 0.066667,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 458,
+        "name": "ELECTRICAL_Switch_APU_Generator"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 88,
+    "name": "ELECTRICAL_Switch_Alternator_2",
+    "durationSeconds": 0.066667,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 456,
+        "name": "ELECTRICAL_Switch_Alternator_2"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 89,
+    "name": "ELECTRICAL_Switch_Alternator_1",
+    "durationSeconds": 0.066667,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 457,
+        "name": "ELECTRICAL_Switch_Alternator_1"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 90,
+    "name": "ELECTRICAL_Push_BusTie",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 433,
+        "name": "ELECTRICAL_Push_BusTie"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 91,
+    "name": "ELECTRICAL_Switch_Connection_MAIN_2",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 430,
+        "name": "ELECTRICAL_Switch_Connection_MAIN_2"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 92,
+    "name": "ELECTRICAL_Switch_Connection_ELEC_2",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 427,
+        "name": "ELECTRICAL_Switch_Connection_ELEC_2"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 93,
+    "name": "ELECTRICAL_Switch_Connection_ELEC_1",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 421,
+        "name": "ELECTRICAL_Switch_Connection_ELEC_1"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 94,
+    "name": "ELECTRICAL_Switch_Connection_MAIN_1",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 418,
+        "name": "ELECTRICAL_Switch_Connection_MAIN_1"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 95,
+    "name": "ELECTRICAL_Push_Cabin",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 424,
+        "name": "ELECTRICAL_Push_Cabin"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 96,
+    "name": "DEICE_Push_Tail",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 290,
+        "name": "DEICE_Push_Tail"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 97,
+    "name": "DEICE_Push_Pitot",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 281,
+        "name": "DEICE_Push_Pitot"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 98,
+    "name": "DEICE_Push_Engine_2",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 278,
+        "name": "DEICE_Push_Engine_2"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 99,
+    "name": "DEICE_Push_Engine_1",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 287,
+        "name": "DEICE_Push_Engine_1"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 100,
+    "name": "DEICE_Push_Airframe",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 284,
+        "name": "DEICE_Push_Airframe"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 101,
+    "name": "AUTOPILOT_Push_VerticalSpeed",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 328,
+        "name": "AUTOPILOT_Push_VerticalSpeed"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 102,
+    "name": "AUTOPILOT_Push_VerticalNavigation",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 330,
+        "name": "AUTOPILOT_Push_VerticalNavigation"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 103,
+    "name": "AUTOPILOT_Push_Navigation",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 336,
+        "name": "AUTOPILOT_Push_Navigation"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 104,
+    "name": "AUTOPILOT_Push_Heading",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 338,
+        "name": "AUTOPILOT_Push_Heading"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 105,
+    "name": "AUTOPILOT_Push_FlightLevelChange",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 332,
+        "name": "AUTOPILOT_Push_FlightLevelChange"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 106,
+    "name": "AUTOPILOT_Push_FlightDirector_2",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 344,
+        "name": "AUTOPILOT_Push_FlightDirector_2"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 107,
+    "name": "AUTOPILOT_Push_FlightDirector_1",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 326,
+        "name": "AUTOPILOT_Push_FlightDirector_1"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 108,
+    "name": "AUTOPILOT_Push_Disconnect_2",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 665,
+        "name": "AUTOPILOT_Push_Disconnect_2"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 109,
+    "name": "AUTOPILOT_Push_Disconnect_1",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 653,
+        "name": "AUTOPILOT_Push_Disconnect_1"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 110,
+    "name": "AUTOPILOT_Push_CPL",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 346,
+        "name": "AUTOPILOT_Push_CPL"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 111,
+    "name": "AUTOPILOT_Push_Bank",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 347,
+        "name": "AUTOPILOT_Push_Bank"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 112,
+    "name": "AUTOPILOT_Push_BackCourse",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 349,
+        "name": "AUTOPILOT_Push_BackCourse"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 113,
+    "name": "AUTOPILOT_Push_Autopilot",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 334,
+        "name": "AUTOPILOT_Push_Autopilot"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 114,
+    "name": "AUTOPILOT_Push_Approach",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 340,
+        "name": "AUTOPILOT_Push_Approach"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 115,
+    "name": "AUTOPILOT_Push_Altitude",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 342,
+        "name": "AUTOPILOT_Push_Altitude"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 116,
+    "name": "AUTOPILOT_Knob_Speed_Push",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 623,
+        "name": "AUTOPILOT_Knob_Speed_Push"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 117,
+    "name": "AUTOPILOT_Knob_Heading_Push",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 627,
+        "name": "AUTOPILOT_Knob_Heading_Push"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 118,
+    "name": "AUTOPILOT_Knob_Course_2_Push",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 625,
+        "name": "AUTOPILOT_Knob_Course_2_Push"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 119,
+    "name": "AUTOPILOT_Knob_Course_1_Push",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 624,
+        "name": "AUTOPILOT_Knob_Course_1_Push"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 120,
+    "name": "AUTOPILOT_Knob_Altitude_Push",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 626,
+        "name": "AUTOPILOT_Knob_Altitude_Push"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 121,
+    "name": "HANDLING_YOKE_Lever_StickLR",
+    "durationSeconds": 0.066667,
+    "channels": 2,
+    "targetNodes": [
+      {
+        "index": 662,
+        "name": "HANDLING_Yoke_2"
+      },
+      {
+        "index": 651,
+        "name": "HANDLING_Yoke_1"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 122,
+    "name": "HANDLING_Lever_Spoilers",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 256,
+        "name": "HANDLING_Lever_Spoilers"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 123,
+    "name": "HANDLING_Switch_Secondary_ElevatorTrim_Available_Cover",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 537,
+        "name": "HANDLING_Switch_Secondary_ElevatorTrim_Available_Cover"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 124,
+    "name": "HANDLING_Switch_Secondary_ElevatorTrim_Available",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 521,
+        "name": "HANDLING_Switch_Secondary_ElevatorTrim_Available"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 125,
+    "name": "PRESSURIZATION_Push_Dump",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 503,
+        "name": "PRESSURIZATION_Push_Dump"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 126,
+    "name": "AUTOPILOT_Knob_Course_1",
+    "durationSeconds": 1.2,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 671,
+        "name": "AUTOPILOT_Knob_Course_1"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 127,
+    "name": "AUTOPILOT_Knob_Speed_Mode",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 351,
+        "name": "AUTOPILOT_Knob_Speed_Mode"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 128,
+    "name": "AUTOPILOT_Knob_Speed",
+    "durationSeconds": 1.2,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 670,
+        "name": "AUTOPILOT_Knob_Speed"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 129,
+    "name": "AUTOPILOT_Knob_Heading",
+    "durationSeconds": 1.2,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 674,
+        "name": "AUTOPILOT_Knob_Heading"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 130,
+    "name": "AUTOPILOT_Knob_Altitude",
+    "durationSeconds": 1.2,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 673,
+        "name": "AUTOPILOT_Knob_Altitude"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 131,
+    "name": "AUTOPILOT_Knob_Course_2",
+    "durationSeconds": 1.2,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 672,
+        "name": "AUTOPILOT_Knob_Course_2"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 132,
+    "name": "INSTRUMENT_Push_Microphone_1",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 409,
+        "name": "INSTRUMENT_Push_Microphone_1"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 133,
+    "name": "INSTRUMENT_Push_DisplayReverse",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 412,
+        "name": "INSTRUMENT_Push_DisplayReverse"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 134,
+    "name": "NAVCOM_Push_COM_1_Tune",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 415,
+        "name": "NAVCOM_Push_COM_1_Tune"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 135,
+    "name": "NAVCOM_Push_COM_2_Tune",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 293,
+        "name": "NAVCOM_Push_COM_2_Tune"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 136,
+    "name": "INSTRUMENT_Push_Display_Reverse_2",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 296,
+        "name": "INSTRUMENT_Push_Display_Reverse_2"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 137,
+    "name": "INSTRUMENT_Push_Microphone_2",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 275,
+        "name": "INSTRUMENT_Push_Microphone_2"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 138,
+    "name": "ELECTRICAL_Push_Avionics_2",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 430,
+        "name": "ELECTRICAL_Switch_Connection_MAIN_2"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 139,
+    "name": "ELECTRICAL_Push_Main_1",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 418,
+        "name": "ELECTRICAL_Switch_Connection_MAIN_1"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 140,
+    "name": "ELECTRICAL_Push_Main_2",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 421,
+        "name": "ELECTRICAL_Switch_Connection_ELEC_1"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 141,
+    "name": "ELECTRICAL_Push_PowerReserve_Auto",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 445,
+        "name": "ELECTRICAL_Push_PowerReserve_Auto"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 142,
+    "name": "ELECTRICAL_Push_PowerReserve_Manual",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 311,
+        "name": "ELECTRICAL_Push_PowerReserve_Manual"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 143,
+    "name": "AS1000_Push_DirectTo_1",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 301,
+        "name": "AS1000_Push_DirectTo_1"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 144,
+    "name": "AS1000_Push_ComNav_1",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 303,
+        "name": "AS1000_Push_ComNav_1"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 145,
+    "name": "AS1000_Push_Procedure_1",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 307,
+        "name": "AS1000_Push_Procedure_1"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 146,
+    "name": "AS1000_Push_FlightPlan_1",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 309,
+        "name": "AS1000_Push_FlightPlan_1"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 147,
+    "name": "AS1000_Push_Clear_1",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 299,
+        "name": "AS1000_Push_Clear_1"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 148,
+    "name": "AS1000_Push_Enter_1",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 305,
+        "name": "AS1000_Push_Enter_1"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 149,
+    "name": "AS1000_Knob_Baro_1",
+    "durationSeconds": 1.2,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 676,
+        "name": "AS1000_Knob_Baro_1"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 150,
+    "name": "AS1000_Knob_PFD_Inner_1",
+    "durationSeconds": 1.2,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 675,
+        "name": "AS1000_Knob_PFD_Inner_1"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 151,
+    "name": "AS1000_Knob_PFD_Outer_1",
+    "durationSeconds": 1.2,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 461,
+        "name": "AS1000_Knob_PFD_Outer_1"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 152,
+    "name": "HANDLING_Wheel_Steering",
+    "durationSeconds": 1.2,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 272,
+        "name": "HANDLING_Wheel_Steering"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 153,
+    "name": "AUTOPILOT_Knob_VerticalSpeed",
+    "durationSeconds": 1.2,
+    "channels": 3,
+    "targetNodes": [
+      {
+        "index": 354,
+        "name": "AUTOPILOT_Knob_VerticalSpeed_Visual"
+      }
+    ],
+    "paths": [
+      "rotation",
+      "scale",
+      "translation"
+    ]
+  },
+  {
+    "index": 154,
+    "name": "FUEL_Push_RunStop_1_Cover",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 535,
+        "name": "FUEL_Push_RunStop_1_Cover"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 155,
+    "name": "FUEL_Push_RunStop_2_Cover",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 536,
+        "name": "FUEL_Push_RunStop_2_Cover"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 156,
+    "name": "AUTOPILOT_Knob_Baro",
+    "durationSeconds": 1.2,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 681,
+        "name": "AUTOPILOT_Knob_Baro"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 157,
+    "name": "AS1000_Knob_Baro_Push_1",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 631,
+        "name": "AS1000_Knob_Baro_Push_1"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 158,
+    "name": "AS1000_Knob_PFD_Inner_Push_1",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 630,
+        "name": "AS1000_Knob_PFD_Inner_Push_1"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 159,
+    "name": "AS1000_Joystick_Range_DN_UP_1",
+    "durationSeconds": 0.066667,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 632,
+        "name": "AS1000_Joystick_Range_DN_UP_1"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 160,
+    "name": "AS1000_Joystick_Range_L_R_1",
+    "durationSeconds": 0.066667,
+    "channels": 2,
+    "targetNodes": [
+      {
+        "index": 633,
+        "name": "AS1000_Joystick_Range_L_R_1"
+      }
+    ],
+    "paths": [
+      "rotation",
+      "translation"
+    ]
+  },
+  {
+    "index": 161,
+    "name": "AS1000_Joystick_Range_Knob_1",
+    "durationSeconds": 1.2,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 677,
+        "name": "AS1000_Joystick_Range_1"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 162,
+    "name": "LIGHTING_Knob_PFD_GTC_1",
+    "durationSeconds": 0.8,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 450,
+        "name": "LIGHTING_Knob_PFD_GTC_1"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 163,
+    "name": "LIGHTING_Knob_PFD_GTC_2",
+    "durationSeconds": 0.8,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 453,
+        "name": "LIGHTING_Knob_PFD_GTC_2"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 164,
+    "name": "LIGHTING_Knob_MFD",
+    "durationSeconds": 0.8,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 268,
+        "name": "LIGHTING_Knob_MFD"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 165,
+    "name": "LIGHTING_Knob_MFD_GTCs",
+    "durationSeconds": 0.8,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 447,
+        "name": "LIGHTING_Knob_MFD_GTCs"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 166,
+    "name": "AS1000_Joystick_Range_Push_1",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 634,
+        "name": "AS1000_Joystick_Range_Push_1"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 167,
+    "name": "AS1000_Knob_PFD_Inner_Push_2",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 645,
+        "name": "AS1000_Knob_PFD_Inner_Push_2"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 168,
+    "name": "AS1000_Knob_Baro_Push_2",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 644,
+        "name": "AS1000_Knob_Baro_Push_2"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 169,
+    "name": "AS1000_Joystick_Range_Push_2",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 643,
+        "name": "AS1000_Joystick_Range_Push_2"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 170,
+    "name": "AS1000_Joystick_Range_L_R_2",
+    "durationSeconds": 0.066667,
+    "channels": 2,
+    "targetNodes": [
+      {
+        "index": 642,
+        "name": "AS1000_Joystick_Range_L_R_2"
+      }
+    ],
+    "paths": [
+      "rotation",
+      "translation"
+    ]
+  },
+  {
+    "index": 171,
+    "name": "AS1000_Joystick_Range_DN_UP_2",
+    "durationSeconds": 0.066667,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 641,
+        "name": "AS1000_Joystick_Range_DN_UP_2"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 172,
+    "name": "AS1000_Joystick_Range_Knob_2",
+    "durationSeconds": 1.2,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 678,
+        "name": "AS1000_Joystick_Range_2"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 173,
+    "name": "AS1000_Knob_PFD_Outer_2",
+    "durationSeconds": 1.2,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 462,
+        "name": "AS1000_Knob_PFD_Outer_2"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 174,
+    "name": "AS1000_Knob_PFD_Inner_2",
+    "durationSeconds": 1.2,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 680,
+        "name": "AS1000_Knob_PFD_Inner_2"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 175,
+    "name": "AS1000_Knob_Baro_2",
+    "durationSeconds": 1.2,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 679,
+        "name": "AS1000_Knob_Baro_2"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 176,
+    "name": "AS1000_Push_Clear_2",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 314,
+        "name": "AS1000_Push_Clear_2"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 177,
+    "name": "AS1000_Push_DirectTo_2",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 324,
+        "name": "AS1000_Push_DirectTo_2"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 178,
+    "name": "AS1000_Push_ComNav_2",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 318,
+        "name": "AS1000_Push_ComNav_2"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 179,
+    "name": "AS1000_Push_Procedure_2",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 320,
+        "name": "AS1000_Push_Procedure_2"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 180,
+    "name": "AS1000_Push_FlightPlan_2",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 322,
+        "name": "AS1000_Push_FlightPlan_2"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 181,
+    "name": "AS1000_Push_Enter_2",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 316,
+        "name": "AS1000_Push_Enter_2"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 182,
+    "name": "PRESSURIZATION_Switch_CabinAlt",
+    "durationSeconds": 0.066667,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 376,
+        "name": "PRESSURIZATION_Switch_CabinAlt"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 183,
+    "name": "HANDLING_RudderPedals_Brake_r",
+    "durationSeconds": 0.033333,
+    "channels": 2,
+    "targetNodes": [
+      {
+        "index": 589,
+        "name": "HANDLING_RudderPedals_2_1_Brake"
+      },
+      {
+        "index": 591,
+        "name": "HANDLING_RudderPedals_2_2_Brake"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 184,
+    "name": "AUTOPILOT_Knob_Baro_1_Push",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 646,
+        "name": "AUTOPILOT_Knob_Baro_Push"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 185,
+    "name": "PASSENGER_Knob_Cockpit_Heat_1",
+    "durationSeconds": 0.8,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 470,
+        "name": "PASSENGER_Knob_Cockpit_Heat_1"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 186,
+    "name": "PASSENGER_Knob_Cockpit_Heat_2",
+    "durationSeconds": 0.8,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 466,
+        "name": "PASSENGER_Knob_Cockpit_Heat_2"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 187,
+    "name": "SAFETY_Push_Warning_1",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 365,
+        "name": "SAFETY_Push_Warning_1"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 188,
+    "name": "SAFETY_Push_Caution_1",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 363,
+        "name": "SAFETY_Push_Caution_1"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 189,
+    "name": "SAFETY_Push_Caution_2",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 361,
+        "name": "SAFETY_Push_Caution_2"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 190,
+    "name": "SAFETY_Push_Warning_2",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 359,
+        "name": "SAFETY_Push_Warning_2"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 191,
+    "name": "ENGINE_Push_AT_1",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 259,
+        "name": "ENGINE_Push_AT_1"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 192,
+    "name": "ENGINE_Push_AT_2",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 571,
+        "name": "ENGINE_Push_AT_2"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 193,
+    "name": "ENGINE_Push_AT_Disc_1",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 260,
+        "name": "ENGINE_Push_AT_Disc_1"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 194,
+    "name": "ENGINE_Push_AT_Disc_2",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 572,
+        "name": "ENGINE_Push_AT_Disc_2"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 195,
+    "name": "ENGINE_Push_TOGA_1",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 261,
+        "name": "ENGINE_Push_TOGA_1"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 196,
+    "name": "ENGINE_Push_TOGA_2",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 573,
+        "name": "ENGINE_Push_TOGA_2"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 197,
+    "name": "ENGINE_Switch_Reverse_1",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 262,
+        "name": "ENGINE_Switch_Reverse_1"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 198,
+    "name": "ENGINE_Switch_Reverse_2",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 574,
+        "name": "ENGINE_Switch_Reverse_2"
+      }
+    ],
+    "paths": [
+      "rotation"
+    ]
+  },
+  {
+    "index": 199,
+    "name": "HANDLING_Push_AutoGroundSpoilers",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 518,
+        "name": "HANDLING_Push_AutoGroundSpoilers"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 200,
+    "name": "AS580_Knob_01_Small_Push_1",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 688,
+        "name": "AS580_Knob_01_Small_Push_1_1"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 201,
+    "name": "AS580_Knob_01_Small_Push_2",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 695,
+        "name": "AS580_Knob_01_Small_Push_2_2"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 202,
+    "name": "AS580_Knob_01_Small_Push_3",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 702,
+        "name": "AS580_Knob_01_Small_Push_3_3"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 203,
+    "name": "AS580_Knob_01_Small_Push_4",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 709,
+        "name": "AS580_Knob_01_Small_Push_4_4"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 204,
+    "name": "AS580_Knob_01_Small_Push_1_1",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 688,
+        "name": "AS580_Knob_01_Small_Push_1_1"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 205,
+    "name": "AS580_Knob_01_Small_Push_2_2",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 695,
+        "name": "AS580_Knob_01_Small_Push_2_2"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 206,
+    "name": "AS580_Knob_01_Small_Push_3_3",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 702,
+        "name": "AS580_Knob_01_Small_Push_3_3"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  },
+  {
+    "index": 207,
+    "name": "AS580_Knob_01_Small_Push_4_4",
+    "durationSeconds": 0.033333,
+    "channels": 1,
+    "targetNodes": [
+      {
+        "index": 709,
+        "name": "AS580_Knob_01_Small_Push_4_4"
+      }
+    ],
+    "paths": [
+      "translation"
+    ]
+  }
+]
