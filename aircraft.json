@@ -1,0 +1,536 @@
+[
+  {
+    "comment": "JetJet Citation Longitude definition built from uploaded jetjet.glb. Geometry positions and wheel radii are model measurements; performance/aero values marked estimated where the manufacturer does not publish required simulation coefficients.",
+    "COM": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "com": [
+      -2.7,
+      0.0,
+      0.4
+    ],
+    "mass": 15000,
+    "tensorFactor": 1.0,
+    "dragFactor": 1.0,
+    "driveRatio": 1.0,
+    "engineInertia": 2.8,
+    "minRPM": 0,
+    "maxRPM": 100,
+    "minimumSpeed": 170,
+    "startAltitude": 1.02,
+    "startTilt": 0,
+    "gearTravelTime": 10.0,
+    "airbrakesTravelTime": 0.85,
+    "flapsPositions": [
+      0,
+      10,
+      20,
+      30
+    ],
+    "flapsSteps": 3,
+    "flapsTravelTime": 0.16,
+    "brakeDamping": 0.72,
+    "contactProperties": {
+      "wheel": {
+        "damping": 0.72,
+        "dynamicFriction": 0.45,
+        "frictionCoef": 0.82,
+        "rollingFriction": 0.018,
+        "lockSpeed": 4.0
+      }
+    },
+    "cameras": {
+      "cockpit": [
+        5.896657,
+        0.406874,
+        0.721995
+      ],
+      "follow": 18.0
+    },
+    "instruments": {
+      "rpm": "rpmJet",
+      "altitude": "altitude",
+      "airspeed": "airspeedJet",
+      "spoilers": "spoilers",
+      "gear": "gear",
+      "flaps": "flaps",
+      "brakes": "brakes"
+    },
+    "parts": [
+      {
+        "name": "root",
+        "type": "root",
+        "node": "Citation_Longitude_COMPLETE_ROOT",
+        "model": "jetjet.glb",
+        "parent": null,
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          90
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "comment": "Y-up glTF conversion handled by Cesium; final root yaw +90 deg maps +Z nose to GeoFS +X forward."
+      },
+      {
+        "name": "FuselageFrame",
+        "type": "frame",
+        "node": "Fuselage",
+        "parent": "root",
+        "collisionPoints": [
+          [
+            13.5698,
+            -0.5935,
+            -0.12196
+          ],
+          [
+            10.53213,
+            -0.5935,
+            -0.21034
+          ],
+          [
+            6.27082,
+            -0.5935,
+            -0.817
+          ],
+          [
+            2.58158,
+            -0.5935,
+            -0.68963
+          ],
+          [
+            -1.77914,
+            -0.5935,
+            0.12061
+          ]
+        ],
+        "comment": "Fuselage underside contact points sampled from actual GLB Fuselage POSITION vertices, transformed to GeoFS axes."
+      },
+      {
+        "name": "MainWing_Aero",
+        "type": "airfoil",
+        "parent": "root",
+        "position": [
+          -3.75,
+          0,
+          0.28
+        ],
+        "forceDirection": "Z",
+        "area": 49.91,
+        "span": 21.01,
+        "chord": 2.375,
+        "aspectRatio": 8.84,
+        "zeroLiftIncidence": -2.0,
+        "stallIncidence": 15.0,
+        "stalls": true,
+        "efficiencyFactor": 0.82,
+        "liftFactor": 1.0,
+        "dragFactor": 1.0,
+        "comment": "49.91 m2 wing planform area and 21.01 m span from Textron published specifications; incidence/polar terms are simulation tuning values."
+      },
+      {
+        "name": "HorizontalTail_Aero",
+        "type": "airfoil",
+        "parent": "root",
+        "position": [
+          -11.18,
+          0,
+          4.8
+        ],
+        "forceDirection": "Z",
+        "area": 7.6,
+        "span": 7.6,
+        "chord": 1.0,
+        "aspectRatio": 7.6,
+        "zeroLiftIncidence": 0.0,
+        "stallIncidence": 18.0,
+        "stalls": true,
+        "efficiencyFactor": 0.78,
+        "liftFactor": 0.82,
+        "dragFactor": 1.0,
+        "comment": "Horizontal-tail planform area is estimated from model geometry, not supplied as certified data."
+      },
+      {
+        "name": "VerticalTail_Aero",
+        "type": "airfoil",
+        "parent": "root",
+        "position": [
+          -10.65,
+          0,
+          4.39
+        ],
+        "forceDirection": "Y",
+        "area": 4.3,
+        "span": 4.1,
+        "chord": 1.05,
+        "aspectRatio": 3.91,
+        "zeroLiftIncidence": 0.0,
+        "stallIncidence": 20.0,
+        "stalls": true,
+        "efficiencyFactor": 0.72,
+        "liftFactor": 0.78,
+        "dragFactor": 1.0,
+        "comment": "Vertical-tail area/aspect ratio estimated from model geometry; force axis is GeoFS lateral Y."
+      },
+      {
+        "name": "Engine_Left",
+        "type": "engine",
+        "node": "Prop1",
+        "parent": "root",
+        "position": [
+          -4.658138,
+          1.628234,
+          1.577242
+        ],
+        "forceDirection": "X",
+        "thrust": 34100,
+        "reverseThrust": 6000,
+        "points": {
+          "forceSourcePoint": [
+            0,
+            0,
+            0
+          ]
+        },
+        "propwash": 0.05,
+        "comment": "HTF7700L rated thrust 34.10 kN each from Textron; reverse thrust is an explicitly marked GeoFS tuning estimate."
+      },
+      {
+        "name": "Engine_Right",
+        "type": "engine",
+        "node": "Prop2",
+        "parent": "root",
+        "position": [
+          -4.658138,
+          -1.628,
+          1.577242
+        ],
+        "forceDirection": "X",
+        "thrust": 34100,
+        "reverseThrust": 6000,
+        "points": {
+          "forceSourcePoint": [
+            0,
+            0,
+            0
+          ]
+        },
+        "propwash": 0.05,
+        "comment": "HTF7700L rated thrust 34.10 kN each from Textron; reverse thrust is an explicitly marked GeoFS tuning estimate."
+      },
+      {
+        "name": "GearWheel_Nose",
+        "type": "wheel",
+        "node": "CenterWheel",
+        "parent": "root",
+        "position": [
+          7.104051,
+          0.0,
+          -0.795481
+        ],
+        "contactType": "wheel",
+        "collisionPoints": [
+          [
+            0.0,
+            0.0,
+            -0.2049
+          ]
+        ],
+        "suspension": {
+          "axis": "Z",
+          "damping": 0.72,
+          "motion": "translate",
+          "ratio": 1.0,
+          "restLength": 0.2049,
+          "stiffness": 190000
+        },
+        "comment": "Exact GLB pivot for CenterWheel; tire radius measured from still-tire mesh bounds (0.2049 m); all three wheel parts are independently declared."
+      },
+      {
+        "name": "GearWheel_Left",
+        "type": "wheel",
+        "node": "LeftWheel",
+        "parent": "root",
+        "position": [
+          -2.579016,
+          1.40137,
+          -0.668438
+        ],
+        "contactType": "wheel",
+        "collisionPoints": [
+          [
+            0.0,
+            0.0,
+            -0.3311
+          ]
+        ],
+        "suspension": {
+          "axis": "Z",
+          "damping": 0.72,
+          "motion": "translate",
+          "ratio": 1.0,
+          "restLength": 0.3311,
+          "stiffness": 260000
+        },
+        "comment": "Exact GLB pivot for LeftWheel; tire radius measured from still-tire mesh bounds (0.3311 m); all three wheel parts are independently declared."
+      },
+      {
+        "name": "GearWheel_Right",
+        "type": "wheel",
+        "node": "RightWheel",
+        "parent": "root",
+        "position": [
+          -2.579016,
+          -1.40137,
+          -0.668438
+        ],
+        "contactType": "wheel",
+        "collisionPoints": [
+          [
+            0.0,
+            0.0,
+            -0.3311
+          ]
+        ],
+        "suspension": {
+          "axis": "Z",
+          "damping": 0.72,
+          "motion": "translate",
+          "ratio": 1.0,
+          "restLength": 0.3311,
+          "stiffness": 260000
+        },
+        "comment": "Exact GLB pivot for RightWheel; tire radius measured from still-tire mesh bounds (0.3311 m); all three wheel parts are independently declared."
+      },
+      {
+        "name": "FlapForce_L1",
+        "type": "airfoil",
+        "parent": "root",
+        "position": [
+          -4.044885,
+          6.495853,
+          0.168151
+        ],
+        "forceDirection": "Z",
+        "liftFactor": 0,
+        "dragFactor": 0,
+        "comment": "Flap aerodynamic lift/drag force station derived from actual flap pivot; runtime coefficient follows native flaps control."
+      },
+      {
+        "name": "FlapForce_L2",
+        "type": "airfoil",
+        "parent": "root",
+        "position": [
+          -3.05244,
+          3.485953,
+          -0.207659
+        ],
+        "forceDirection": "Z",
+        "liftFactor": 0,
+        "dragFactor": 0,
+        "comment": "Flap aerodynamic lift/drag force station derived from actual flap pivot; runtime coefficient follows native flaps control."
+      },
+      {
+        "name": "FlapForce_R1",
+        "type": "airfoil",
+        "parent": "root",
+        "position": [
+          -4.044885,
+          -6.495853,
+          0.168151
+        ],
+        "forceDirection": "Z",
+        "liftFactor": 0,
+        "dragFactor": 0,
+        "comment": "Flap aerodynamic lift/drag force station derived from actual flap pivot; runtime coefficient follows native flaps control."
+      },
+      {
+        "name": "FlapForce_R2",
+        "type": "airfoil",
+        "parent": "root",
+        "position": [
+          -3.05244,
+          -3.485953,
+          -0.207659
+        ],
+        "forceDirection": "Z",
+        "liftFactor": 0,
+        "dragFactor": 0,
+        "comment": "Flap aerodynamic lift/drag force station derived from actual flap pivot; runtime coefficient follows native flaps control."
+      },
+      {
+        "name": "SpoilerForce_L1",
+        "type": "airfoil",
+        "parent": "root",
+        "position": [
+          -2.723113,
+          3.215087,
+          0.276233
+        ],
+        "forceDirection": "Z",
+        "liftFactor": 0,
+        "dragFactor": 0,
+        "comment": "Spoiler aerodynamic lift dump and drag station derived from actual spoiler pivot; runtime coefficient follows native airbrakes control."
+      },
+      {
+        "name": "SpoilerForce_L2",
+        "type": "airfoil",
+        "parent": "root",
+        "position": [
+          -3.187831,
+          4.864132,
+          0.373245
+        ],
+        "forceDirection": "Z",
+        "liftFactor": 0,
+        "dragFactor": 0,
+        "comment": "Spoiler aerodynamic lift dump and drag station derived from actual spoiler pivot; runtime coefficient follows native airbrakes control."
+      },
+      {
+        "name": "SpoilerForce_L3",
+        "type": "airfoil",
+        "parent": "root",
+        "position": [
+          -3.187831,
+          4.864132,
+          0.373245
+        ],
+        "forceDirection": "Z",
+        "liftFactor": 0,
+        "dragFactor": 0,
+        "comment": "Spoiler aerodynamic lift dump and drag station derived from actual spoiler pivot; runtime coefficient follows native airbrakes control."
+      },
+      {
+        "name": "SpoilerForce_R1",
+        "type": "airfoil",
+        "parent": "root",
+        "position": [
+          -2.723113,
+          -3.215087,
+          0.276233
+        ],
+        "forceDirection": "Z",
+        "liftFactor": 0,
+        "dragFactor": 0,
+        "comment": "Spoiler aerodynamic lift dump and drag station derived from actual spoiler pivot; runtime coefficient follows native airbrakes control."
+      },
+      {
+        "name": "SpoilerForce_R2",
+        "type": "airfoil",
+        "parent": "root",
+        "position": [
+          -3.187832,
+          -4.864132,
+          0.373245
+        ],
+        "forceDirection": "Z",
+        "liftFactor": 0,
+        "dragFactor": 0,
+        "comment": "Spoiler aerodynamic lift dump and drag station derived from actual spoiler pivot; runtime coefficient follows native airbrakes control."
+      },
+      {
+        "name": "SpoilerForce_R3",
+        "type": "airfoil",
+        "parent": "root",
+        "position": [
+          -3.187832,
+          -4.864132,
+          0.373245
+        ],
+        "forceDirection": "Z",
+        "liftFactor": 0,
+        "dragFactor": 0,
+        "comment": "Spoiler aerodynamic lift dump and drag station derived from actual spoiler pivot; runtime coefficient follows native airbrakes control."
+      },
+      {
+        "name": "AileronForce_L",
+        "type": "airfoil",
+        "parent": "root",
+        "position": [
+          -4.327203,
+          7.54886,
+          0.400695
+        ],
+        "forceDirection": "Z",
+        "liftFactor": 0,
+        "dragFactor": 0,
+        "comment": "Differential aileron aerodynamic force station at actual GLB aileron pivot."
+      },
+      {
+        "name": "AileronForce_R",
+        "type": "airfoil",
+        "parent": "root",
+        "position": [
+          -4.327203,
+          -7.54886,
+          0.400695
+        ],
+        "forceDirection": "Z",
+        "liftFactor": 0,
+        "dragFactor": 0,
+        "comment": "Differential aileron aerodynamic force station at actual GLB aileron pivot."
+      },
+      {
+        "name": "ElevatorForce_L",
+        "type": "airfoil",
+        "parent": "root",
+        "position": [
+          -10.968645,
+          0.093274,
+          4.773645
+        ],
+        "forceDirection": "Z",
+        "liftFactor": 0,
+        "dragFactor": 0,
+        "comment": "Pitch-control aerodynamic force station at actual GLB elevator pivot."
+      },
+      {
+        "name": "ElevatorForce_R",
+        "type": "airfoil",
+        "parent": "root",
+        "position": [
+          -10.968849,
+          -0.094422,
+          4.77278
+        ],
+        "forceDirection": "Z",
+        "liftFactor": 0,
+        "dragFactor": 0,
+        "comment": "Pitch-control aerodynamic force station at actual GLB elevator pivot."
+      },
+      {
+        "name": "RudderForce",
+        "type": "airfoil",
+        "parent": "root",
+        "position": [
+          -10.651153,
+          0.002397,
+          4.394309
+        ],
+        "forceDirection": "Y",
+        "liftFactor": 0,
+        "dragFactor": 0,
+        "comment": "Yaw-control side-force station at actual GLB rudder pivot."
+      }
+    ],
+    "shadowBox": [
+      10.6,
+      22.6
+    ],
+    "sounds": [],
+    "reverse": true,
+    "autopilot": true,
+    "motionSensitivity": 0.2,
+    "cockpitModel": true
+  }
+]

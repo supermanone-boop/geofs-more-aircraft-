@@ -1,0 +1,373 @@
+{
+  "aircraft": "Cessna Citation Longitude — JetJet GLB",
+  "model": {
+    "file": "jetjet.glb",
+    "bytes": 49555624,
+    "node_count": 721,
+    "mesh_count": 554,
+    "animation_count": 208,
+    "skin_count": 0,
+    "measured_bounds_m": {
+      "length": 22.522,
+      "wingspan": 21.045,
+      "height": 6.126
+    },
+    "source_axis": "glTF Y-up, +Z nose, +X starboard/right (as observed from named L/R panels)",
+    "geofs_axis": "+X forward, +Y left, +Z up",
+    "conversion": "Cesium performs glTF Y-up to Z-up; aircraft root yaw +90 degrees then maps model nose to GeoFS +X. Final raw-node basis for physical points is [z,x,y]."
+  },
+  "manufacturer_data": {
+    "source": "Textron Aviation Citation Longitude official specifications",
+    "length_m": 22.3,
+    "height_m": 5.9,
+    "wingspan_m": 21.01,
+    "wing_area_m2": 49.91,
+    "max_takeoff_weight_kg": 17917,
+    "max_landing_weight_kg": 15195,
+    "basic_operating_weight_kg": 10705,
+    "usable_fuel_mass_kg": 6577,
+    "max_cruise_speed_ktas": 483,
+    "max_operating_mach": 0.84,
+    "max_range_nm": 3500,
+    "max_altitude_ft": 45000,
+    "engines": [
+      {
+        "model": "Honeywell HTF7700L",
+        "rated_thrust_kN": 34.1
+      },
+      {
+        "model": "Honeywell HTF7700L",
+        "rated_thrust_kN": 34.1
+      }
+    ]
+  },
+  "simulation_start_values": {
+    "mass_kg": 15000,
+    "mass_status": "estimated scenario load between basic operating mass and MTOW; replace by actual selected payload/fuel mass if known",
+    "com_geofs_m": [
+      -2.7,
+      0.0,
+      0.4
+    ],
+    "com_status": "estimated from aircraft proportions and GLB geometry; not a manufacturer-published CG datum",
+    "tensor_factor": 1.0,
+    "global_drag_factor": 1.0,
+    "engine_inertia": 2.8,
+    "minimum_air_start_speed_kt": 170,
+    "minimum_air_start_speed_note": "GeoFS minimumSpeed means initial air-start speed, not stall speed.",
+    "flaps_degrees": [
+      0,
+      10,
+      20,
+      30
+    ],
+    "flap_detents_status": "GeoFS control detents chosen as tunable positions; exact Longitude detent-angle schedule is not claimed.",
+    "gear_retract_time_s": 10.0,
+    "spoiler_travel_time_s": 0.85,
+    "flap_travel_time_s_per_degree": 0.16
+  },
+  "speed_envelope": {
+    "vmo_kias": 325,
+    "mmo": 0.84,
+    "vmo_note": "325 KIAS is used as a conservative config limit from operating reference; Textron current public product specification confirms MMO 0.84 and cruise speed 483 KTAS but not VMO in its public product page.",
+    "maximum_cruise_ktas": 483,
+    "maximum_mach": 0.84,
+    "vfe_kias_estimates": {
+      "detent_1": 250,
+      "detent_2": 230,
+      "detent_3": 180
+    },
+    "gear_limit_kias_estimate": 230,
+    "stall_speed_kcas_estimates": {
+      "clean": 129,
+      "flaps_1": 116,
+      "flaps_2": 111,
+      "full": 102
+    },
+    "note": "VFE, VLE/VLO and stall references are planning/tuning estimates only; actual certification/POH schedule varies with configuration and weight. Not asserted as official current AFM limits."
+  },
+  "measured_gear": {
+    "nose": {
+      "node": "CenterWheel",
+      "position_geofs_m": [
+        7.104051,
+        0.0,
+        -0.795481
+      ],
+      "radius_m": 0.2049,
+      "collision_point_local_m": [
+        0,
+        0,
+        -0.2049
+      ],
+      "clip": "GEAR_Center",
+      "tire_clip": "GEAR_Center_Tire"
+    },
+    "left": {
+      "node": "LeftWheel",
+      "position_geofs_m": [
+        -2.579016,
+        1.40137,
+        -0.668438
+      ],
+      "radius_m": 0.3311,
+      "collision_point_local_m": [
+        0,
+        0,
+        -0.3311
+      ],
+      "clip": "GEAR_Left",
+      "tire_clip": "GEAR_Left_Tire"
+    },
+    "right": {
+      "node": "RightWheel",
+      "position_geofs_m": [
+        -2.579016,
+        -1.40137,
+        -0.668438
+      ],
+      "radius_m": 0.3311,
+      "collision_point_local_m": [
+        0,
+        0,
+        -0.3311
+      ],
+      "clip": "GEAR_Right",
+      "tire_clip": "GEAR_Right_Tire"
+    }
+  },
+  "collision": {
+    "fuselage_node": "Fuselage",
+    "fuselage_part": "FuselageFrame",
+    "collision_points_parent_space": [
+      [
+        13.5698,
+        -0.5935,
+        -0.12196
+      ],
+      [
+        10.53213,
+        -0.5935,
+        -0.21034
+      ],
+      [
+        6.27082,
+        -0.5935,
+        -0.817
+      ],
+      [
+        2.58158,
+        -0.5935,
+        -0.68963
+      ],
+      [
+        -1.77914,
+        -0.5935,
+        0.12061
+      ]
+    ],
+    "wheel_parts": [
+      "GearWheel_Nose",
+      "GearWheel_Left",
+      "GearWheel_Right"
+    ],
+    "note": "5 actual fuselage lower-silhouette contact points + 3 tire bottom contacts. Ground handling still needs live test."
+  },
+  "pilot_camera": {
+    "node": "PILOT_0",
+    "position_geofs_m": [
+      5.896657,
+      0.406874,
+      0.721995
+    ],
+    "secondary_node": "PILOT_1",
+    "secondary_position_geofs_m": [
+      5.896657,
+      -0.408052,
+      0.721995
+    ],
+    "camera_definition": "cockpit position is model-derived PILOT_0 location. Follow and Chase use unmodified native GeoFS camera definitions."
+  },
+  "aerodynamic_control_surfaces": {
+    "flaps": [
+      {
+        "node": "LeftFlaps1",
+        "position_geofs_m": [
+          -4.044885,
+          6.495853,
+          0.168151
+        ]
+      },
+      {
+        "node": "LeftFlaps2",
+        "position_geofs_m": [
+          -3.05244,
+          3.485953,
+          -0.207659
+        ]
+      },
+      {
+        "node": "RightFlaps1",
+        "position_geofs_m": [
+          -4.044885,
+          -6.495853,
+          0.168151
+        ]
+      },
+      {
+        "node": "RightFlaps2",
+        "position_geofs_m": [
+          -3.05244,
+          -3.485953,
+          -0.207659
+        ]
+      }
+    ],
+    "spoilers": [
+      {
+        "node": "LeftSpoiler1",
+        "position_geofs_m": [
+          -2.723113,
+          3.215087,
+          0.276233
+        ]
+      },
+      {
+        "node": "LeftSpoiler2",
+        "position_geofs_m": [
+          -3.187831,
+          4.864132,
+          0.373245
+        ]
+      },
+      {
+        "node": "LeftSpoiler3",
+        "position_geofs_m": [
+          -3.187831,
+          4.864132,
+          0.373245
+        ]
+      },
+      {
+        "node": "RightSpoiler1",
+        "position_geofs_m": [
+          -2.723113,
+          -3.215087,
+          0.276233
+        ]
+      },
+      {
+        "node": "RightSpoiler2",
+        "position_geofs_m": [
+          -3.187832,
+          -4.864132,
+          0.373245
+        ]
+      },
+      {
+        "node": "RightSpoiler3",
+        "position_geofs_m": [
+          -3.187832,
+          -4.864132,
+          0.373245
+        ]
+      }
+    ],
+    "ailerons": [
+      {
+        "node": "LeftAileron",
+        "position_geofs_m": [
+          -4.327203,
+          7.54886,
+          0.400695
+        ]
+      },
+      {
+        "node": "RightAileron",
+        "position_geofs_m": [
+          -4.327203,
+          -7.54886,
+          0.400695
+        ]
+      }
+    ],
+    "elevators": [
+      {
+        "node": "LeftElevator",
+        "position_geofs_m": [
+          -10.968645,
+          0.093274,
+          4.773645
+        ]
+      },
+      {
+        "node": "RightElevator",
+        "position_geofs_m": [
+          -10.968849,
+          -0.094422,
+          4.77278
+        ]
+      }
+    ],
+    "rudder": {
+      "node": "TailRudder",
+      "position_geofs_m": [
+        -10.651153,
+        0.002397,
+        4.394309
+      ]
+    }
+  },
+  "aerodynamic_coefficients_estimated": {
+    "flap_lift_factor_each": 0.55,
+    "flap_drag_factor_each": 0.12,
+    "spoiler_negative_lift_factor_each": 0.16,
+    "spoiler_drag_factor_each": 0.35,
+    "aileron_lift_factor_each": 0.12,
+    "elevator_lift_factor_each": 0.22,
+    "rudder_side_force_factor": 0.22,
+    "note": "Starting coefficients for GeoFS coefficient-only AirfoilParts; they are not wind-tunnel values and require actual flight tuning."
+  },
+  "confidence": {
+    "measured_from_glb": [
+      "node hierarchy",
+      "animation names and channels",
+      "wheel node positions",
+      "tire radii from mesh bounds",
+      "pilot camera positions",
+      "control-surface pivot coordinates",
+      "fuselage collision points",
+      "model dimensions"
+    ],
+    "official_textron": [
+      "MTOW",
+      "MLW",
+      "basic operating weight",
+      "wing planform area",
+      "wingspan",
+      "length",
+      "height",
+      "maximum cruise speed",
+      "MMO",
+      "engine model and rated thrust"
+    ],
+    "estimated_or_unverified": [
+      "operating mass and CG",
+      "tail planform areas",
+      "aero force coefficients",
+      "stall/VFE/gear speed schedule",
+      "suspension damping and stiffness",
+      "aircraft performance tuning"
+    ],
+    "live_test_required": [
+      "GeoFS load and coordinate orientation",
+      "wheel/tire collision at runway",
+      "bounce and suspension response",
+      "spoiler lift dump and drag response",
+      "flap lift and drag response",
+      "handling trim and control direction",
+      "camera cockpit position and mouse picking",
+      "animation playback in Cesium 1.96"
+    ]
+  }
+}

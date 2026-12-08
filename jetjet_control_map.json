@@ -1,0 +1,166 @@
+{
+  "sourceModel": "jetjet.glb",
+  "animationCount": 208,
+  "nodes": 721,
+  "manualAnimationPolicy": "All 208 clips are exposed. Clips explicitly selected as Manual in the UI stop automatic state mapping. Target/property conflicts are exclusive: one animation per glTF node/property at a time.",
+  "gear": {
+    "clips": [
+      "GEAR_Center",
+      "GEAR_Left",
+      "GEAR_Right"
+    ],
+    "nodes": [
+      "CenterWheel",
+      "LeftWheel",
+      "RightWheel"
+    ],
+    "control": "GeoFS controls.gear",
+    "direction": "0=retracted, 1=extended",
+    "allWheels": true
+  },
+  "tireSpin": {
+    "clips": [
+      "GEAR_Center_Tire",
+      "GEAR_Left_Tire",
+      "GEAR_Right_Tire"
+    ],
+    "radiusM": {
+      "nose": 0.2049,
+      "left": 0.3311,
+      "right": 0.3311
+    },
+    "control": "GeoFS animation.values.rollingSpeed and ground contact"
+  },
+  "flaps": {
+    "clips": [
+      "HANDLING_Flaps_L",
+      "HANDLING_Flaps_R",
+      "HANDLING_Lever_Flaps"
+    ],
+    "nodes": [
+      "LeftFlaps1",
+      "LeftFlaps2",
+      "RightFlaps1",
+      "RightFlaps2",
+      "HANDLING_Lever_Flaps"
+    ],
+    "control": "GeoFS controls.flaps position / target",
+    "aeroParts": [
+      "FlapForce_L1",
+      "FlapForce_L2",
+      "FlapForce_R1",
+      "FlapForce_R2"
+    ]
+  },
+  "spoilers": {
+    "clips": [
+      "HANDLING_Spoiler_L1",
+      "HANDLING_Spoiler_L2",
+      "HANDLING_Spoiler_L3",
+      "HANDLING_Spoiler_R1",
+      "HANDLING_Spoiler_R2",
+      "HANDLING_Spoiler_R3",
+      "HANDLING_Lever_Spoilers"
+    ],
+    "nodes": [
+      "LeftSpoiler1",
+      "LeftSpoiler2",
+      "LeftSpoiler3",
+      "RightSpoiler1",
+      "RightSpoiler2",
+      "RightSpoiler3",
+      "HANDLING_Lever_Spoilers"
+    ],
+    "control": "GeoFS controls.airbrakes position / target",
+    "aeroParts": [
+      "SpoilerForce_L1",
+      "SpoilerForce_L2",
+      "SpoilerForce_L3",
+      "SpoilerForce_R1",
+      "SpoilerForce_R2",
+      "SpoilerForce_R3"
+    ]
+  },
+  "throttle": {
+    "clips": [
+      "ENGINE_Lever_Throttle_1",
+      "ENGINE_Lever_Throttle_2"
+    ],
+    "nodes": [
+      "ENGINE_Lever_Throttle_1",
+      "ENGINE_Lever_Throttle_2"
+    ],
+    "control": "GeoFS controls.throttle"
+  },
+  "turbines": {
+    "clips": [
+      "ENGINE_Turbine_1",
+      "ENGINE_Turbine_2"
+    ],
+    "nodes": [
+      "Prop1",
+      "Prop2"
+    ],
+    "control": "engine N1/RPM if available; throttle spool fallback"
+  },
+  "pitch": {
+    "clips": [
+      "HANDLING_Elevator",
+      "HANDLING_YOKE_Lever_StickForeAft"
+    ],
+    "nodes": [
+      "LeftElevator",
+      "RightElevator",
+      "HANDLING_Yoke_1",
+      "HANDLING_Yoke_2"
+    ],
+    "aeroParts": [
+      "ElevatorForce_L",
+      "ElevatorForce_R"
+    ]
+  },
+  "roll": {
+    "clips": [
+      "HANDLING_Aileron_L",
+      "HANDLING_Aileron_R",
+      "HANDLING_YOKE_Lever_StickLR"
+    ],
+    "nodes": [
+      "LeftAileron",
+      "RightAileron",
+      "HANDLING_Yoke_1",
+      "HANDLING_Yoke_2"
+    ],
+    "aeroParts": [
+      "AileronForce_L",
+      "AileronForce_R"
+    ]
+  },
+  "yaw": {
+    "clips": [
+      "HANDLING_Rudder",
+      "HANDLING_RudderPedals",
+      "GEAR_Steering",
+      "HANDLING_Wheel_Steering"
+    ],
+    "nodes": [
+      "TailRudder",
+      "HANDLING_RudderPedals_1",
+      "HANDLING_RudderPedals_2",
+      "CenterWheel"
+    ],
+    "aeroParts": [
+      "RudderForce"
+    ]
+  },
+  "camera": {
+    "cockpitNode": "PILOT_0",
+    "cockpitPosition": [
+      5.896657,
+      0.406874,
+      0.721995
+    ],
+    "modes": "Native GeoFS Cockpit/Follow/Chase indices; no FOV/camera input handlers changed."
+  },
+  "clickableCockpit": "Any known animated control node can be selected from the cockpit list; recognized flight controls drive native GeoFS controls, other clips can be clicked or manually set."
+}
